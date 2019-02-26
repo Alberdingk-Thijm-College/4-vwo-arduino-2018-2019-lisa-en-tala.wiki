@@ -13,4 +13,4 @@ Je kunt de codes vinden in Github onder de “file” ‘Basis Opdracht.’.
 Insert photo here
 
 ### En hier zie je de fritzing van de stoplicht:
-![](file:///Users/gebruiker/Desktop/Screenshot%202019-02-26%20at%2011.24.50.png)
+Insert photo here
