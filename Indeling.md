@@ -6,3 +6,6 @@ Ik heb twee stoplichten gemaakt. Een is een basis stoplicht en de andere is een 
 
 Ik heb een issues pagina in Github. De issues pagina wordt goed bijgehouden. Hier wordt makkelijk en overzichtelijk een overview gemaakt waarin je kunt zien wat er gedaan moet worden. Je kunt issues ook labels geven, dus zijn de issues makkelijk te ordenen. Ik heb een paar issues geschreven, er waren een paar vragen in sommige issues, maar ik heb alles beantwoorden.  
 
+### Pages
+In elke Pagina, staat een van de Opdrachten. Een voor de Basis en een voor de voetganger.
+De laatste Pagina heeft de taakverdeling
