@@ -10,7 +10,7 @@ Dus wanneer LED 1 wordt uitgeschakeld, betekent dit dat LED 8 groen wordt. Daarn
 Je kunt de codes vinden in Github onder de “file” ‘Basis Opdracht.’. 
 
 ### Hier is een plaatje die uitlegt hoe de codes werken: 
-Insert photo here
+![image](https://i.imgur.com/Sde0EYn.png)
 
 ### En hier zie je de fritzing van de stoplicht:
 ![image](https://i.imgur.com/bCk3rB7.png)
