@@ -6,6 +6,7 @@
 4. Fritzing: Tala
 5. Codes: Tala
 6. Issues: Tala
+
 enzo...
 
 In conclusie Tala heeft alles gedaan! 
